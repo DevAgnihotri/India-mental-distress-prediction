@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Wellbeing India — Mental Distress Forecaster (mock data)</title>
+<meta name="description" content="India edition of the Wellbeing dashboard: explore state- and district-level frequent mental distress forecasts from depression and household economic hardship. Built on a synthetic dataset." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..900;1,8..60,300..900&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner">
+    <span class="kicker">India edition &middot; by <span data-site="author"></span></span>
+    <span class="topbar__rule"></span>
+    <span class="kicker">Synthetic data · real boundaries</span>
+  </div>
+</div>
+
+<main class="page">
+
+  <header class="hero reveal" style="--d:0ms">
+    <div class="hero__copy">
+      <div class="hero__eyebrow">
+        <span class="wordmark"><span class="wordmark__dot" aria-hidden="true"></span>Wellbeing</span>
+        <span class="kicker">Interactive companion</span>
+        <span class="mock-badge">Mock data</span>
+      </div>
+      <h1 class="hero__title">Predicting <em>Mental&nbsp;Distress</em><br />across India.</h1>
+      <p class="hero__lede">
+        A state-level forecaster with a district-level extension. Explore how depression and a composite
+        household economic-hardship index relate to frequent mental distress, on a synthetic dataset
+        shaped like NFHS-style district indicators.
+      </p>
+      <ul class="hero__byline">
+        <li><span class="kicker">Author</span><span data-site="author"></span></li>
+        <li id="project-li"><span class="kicker">Focus</span><span data-site="project"></span></li>
+        <li><span class="kicker">Data</span>Synthetic · 36 states/UTs · <span data-m="district.n_total"></span> districts · 28 measures</li>
+        <li><span class="kicker">Method</span>Cross-validated OLS · hardship index</li>
+      </ul>
+    </div>
+    <aside class="hero__stats">
+      <div class="bignum bignum--wine"><span class="bignum__value"><span data-m="district.n_total"></span></span><span class="kicker">Mock districts, 36 states &amp; UTs</span></div>
+      <div class="bignum bignum--sage"><span class="bignum__value">R²<span class="bignum__suffix"> </span><span data-m="state.r2_cv" data-f="2"></span></span><span class="kicker">State model, leave-one-out CV</span></div>
+      <div class="bignum"><span class="bignum__value">±<span data-m="state.rmse_cv" data-f="2"></span></span><span class="kicker">Avg. error, percentage points</span></div>
+    </aside>
+  </header>
+
+  <section class="section reveal" id="forecaster" style="--d:120ms">
+    <div class="section__head">
+      <span class="section__num">1</span><h2 class="section__title">The Forecaster</h2><span class="section__rule"></span>
+      <span class="kicker" id="forecaster-scope-label">Pick a state to begin</span>
+    </div>
+    <div class="view-switcher">
+      <span class="kicker">Analysis level</span>
+      <div class="segmented" role="group" aria-label="State or district analysis">
+        <button type="button" class="segmented__button is-active" data-mode="state" aria-pressed="true">State / UT</button>
+        <button type="button" class="segmented__button" data-mode="district" aria-pressed="false">District</button>
+      </div>
+      <span class="muted small" id="mode-note"></span>
+    </div>
+    <div class="forecaster">
+      <div class="forecaster__pick card card--paper">
+        <div class="kicker kicker--wine" id="picker-step">Step 01 &middot; Select a state</div>
+        <span id="state-display" class="state-display" aria-hidden="true"></span>
+        <label for="state-select" class="visually-hidden">Choose a state or union territory</label>
+        <div class="select-wrap">
+          <select id="state-select" class="select-state"></select>
+          <svg class="select-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 L6 6.5 L11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div id="county-picker" class="county-picker" hidden>
+          <label for="county-select" class="kicker">District</label>
+          <div class="select-wrap">
+            <select id="county-select" class="select-state"></select>
+            <svg class="select-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 L6 6.5 L11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <p id="state-helper" class="muted small"></p>
+        <div class="hardship-icons" aria-label="Hardship components">
+          <span title="No health insurance">🏥</span><span title="No clean cooking fuel">🍳</span>
+          <span title="No improved sanitation">🚽</span><span title="Women without a bank account">🏦</span>
+        </div>
+      </div>
+
+      <div class="forecaster__inputs card card--paper">
+        <div class="kicker">Step 02 &middot; Adjust inputs</div>
+        <div class="input-row">
+          <div class="input-row__label"><span class="serif-h3">Depression</span><output id="depression-out" class="num">0</output></div>
+          <p class="muted small">Modeled prevalence, % of adults</p>
+          <input id="depression" type="range" step="0.001" class="slider slider--wine" />
+          <div class="ticklabels"><span id="dep-min"></span><span id="dep-max"></span></div>
+        </div>
+        <div class="input-row">
+          <div class="input-row__label"><span class="serif-h3">Economic Hardship</span><output id="financial-out" class="num">0</output></div>
+          <p class="muted small">Index of 4 household deprivation gaps (SD units; 0 = average district)</p>
+          <input id="financial" type="range" step="0.001" class="slider slider--sage" />
+          <div class="ticklabels"><span id="fin-min"></span><span id="fin-max"></span></div>
+        </div>
+        <button id="reset-state" type="button" class="link-btn"></button>
+      </div>
+
+      <div class="forecaster__result card card--navy">
+        <div class="kicker kicker--cream">Step 03 &middot; Predicted Distress</div>
+        <div class="result-num"><span id="prediction" class="result-num__value">0.00</span><span class="result-num__suffix">%</span></div>
+        <div class="result-meta">
+          <div><span class="kicker kicker--dim">Dataset value</span><span class="num num--cream" id="actual-out">–</span><span class="muted-cream">%</span></div>
+          <div><span class="kicker kicker--dim">Residual</span><span class="num num--cream" id="residual-out">–</span><span class="muted-cream"> pp</span></div>
+          <div><span class="kicker kicker--dim">vs. average</span><span class="num num--cream" id="vsavg-out">–</span><span class="muted-cream"> pp</span></div>
+        </div>
+        <p class="muted-cream small mt">Equation:&nbsp;<span class="mono" id="result-equation"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="map-section" style="--d:0ms">
+    <div class="section__head">
+      <span class="section__num">2</span><h2 class="section__title">India <em>Distress Map</em></h2><span class="section__rule"></span>
+      <span class="kicker" id="map-mode-label"></span>
+    </div>
+    <div class="map-view-switcher">
+      <div><span class="kicker">Map view</span><span class="muted small" id="map-coverage-note"></span></div>
+      <div class="segmented" role="group" aria-label="State or district map">
+        <button type="button" class="segmented__button is-active" data-mode="state" aria-pressed="true">States / UTs</button>
+        <button type="button" class="segmented__button" data-mode="district" aria-pressed="false">Districts</button>
+      </div>
+    </div>
+    <div class="map-card card">
+      <div id="cartogram" class="cartogram" role="img" aria-label="Map of India with state and district boundaries: wine fills indicate higher predicted mental distress.">
+        <div class="cartogram__hint kicker">hover · click to select</div>
+        <div class="cartogram__tooltip" id="map-tooltip" hidden></div>
+      </div>
+      <div id="ut-chips" class="ut-chips" aria-label="Small states and union territories"></div>
+      <div class="map-card__legend">
+        <div class="legend"><span class="kicker">Predicted distress (%)</span><div class="legend__bar" aria-hidden="true"></div>
+          <div class="legend__scale"><span id="lg0"></span><span id="lg1"></span><span id="lg2"></span><span id="lg3"></span></div></div>
+        <div class="legend"><span class="kicker">Selected</span><span class="muted small" id="map-selected-label"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="leaderboards" style="--d:0ms">
+    <div class="section__head">
+      <span class="section__num">3</span><h2 class="section__title">Where the <em>burden falls</em>.</h2><span class="section__rule"></span>
+      <span class="kicker" id="burden-scope-label"></span>
+    </div>
+    <div class="boards">
+      <div class="board card card--paper"><div class="kicker kicker--wine" id="board-high-title"></div><ol id="board-high" class="board__list"></ol></div>
+      <div class="board card card--paper"><div class="kicker kicker--sage" id="board-low-title"></div><ol id="board-low" class="board__list"></ol></div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="model-card" style="--d:0ms">
+    <div class="section__head"><span class="section__num">4</span><h2 class="section__title">Model card.</h2><span class="section__rule"></span></div>
+    <div class="modelcard">
+      <div class="modelcard__eqn">
+        <div class="kicker">Fitted equation &middot; state-level OLS (population-weighted state means)</div>
+        <div class="eqn">
+          <span class="muted">distress&nbsp;=</span><span class="num--ink" data-m="state.intercept" data-f="3"></span><span class="muted">+</span>
+          <span class="num--wine" data-m="state.depression" data-f="3"></span><span class="muted">·</span><span>depression</span><span class="muted">+</span>
+          <span class="num--sage" data-m="state.hardship" data-f="3"></span><span class="muted">·</span><span>hardship_index</span>
+        </div>
+      </div>
+      <div class="modelcard__stats">
+        <div class="stat"><span class="kicker">R² (LOO-CV)</span><span class="stat__v" data-m="state.r2_cv" data-f="3"></span></div>
+        <div class="stat"><span class="kicker">RMSE</span><span class="stat__v" data-m="state.rmse_cv" data-f="3"></span></div>
+        <div class="stat"><span class="kicker">n</span><span class="stat__v" data-m="state.n"></span></div>
+        <div class="stat"><span class="kicker">Dep. only R²</span><span class="stat__v" data-m="state.r2_dep_only" data-f="3"></span></div>
+        <div class="stat"><span class="kicker">Hardship only R²</span><span class="stat__v" data-m="state.r2_hard_only" data-f="3"></span></div>
+      </div>
+    </div>
+    <div class="county-extension card card--paper">
+      <div>
+        <span class="kicker kicker--sage">District extension &middot; secondary analysis</span>
+        <p class="county-extension__copy">A complete-case district model with leave-one-state-out validation. District values are noisier than state means, so the fit is weaker; nothing is imputed.</p>
+      </div>
+      <div class="county-extension__metrics">
+        <span><strong data-m="district.n"></strong><small>districts</small></span>
+        <span><strong data-m="district.r2_cv" data-f="3"></strong><small>leave-state-out R²</small></span>
+        <span><strong data-m="district.rmse_cv" data-f="3"></strong><small>RMSE (pp)</small></span>
+        <span class="mono" id="district-eqn"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="callout reveal" style="--d:0ms">
+    <div class="callout__inner">
+      <div class="kicker kicker--cream">In Summary</div>
+      <p class="callout__text">
+        On this mock dataset, depression and a household-hardship index together explain about
+        <em><span data-m="state.r2_cv" data-f="0" data-pct="1"></span>%</em> of the variation in state-level mental distress, using
+        cross-validation rather than one lucky split &mdash; and the two predictors beat either one alone. The pipeline is the point:
+        swap in real district data and every table, figure and map rebuilds.
+      </p>
+      <div class="callout__chain">
+        <span>Mock<small class="kicker">synthetic data</small></span><span class="arrow">→</span>
+        <span>2<small class="kicker">predictors</small></span><span class="arrow">→</span>
+        <span><span data-m="state.n"></span><small class="kicker">state estimates</small></span><span class="arrow">→</span>
+        <span><span data-m="state.rmse_cv" data-f="2"></span><small class="kicker">RMSE (pp)</small></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="limits" style="--d:0ms">
+    <div class="section__head"><span class="section__num">5</span><h2 class="section__title">Read it carefully.</h2><span class="section__rule"></span></div>
+    <ol class="limits">
+      <li><span class="kicker kicker--wine">Synthetic data</span>Every relationship was built into the generator. These are not findings about India.</li>
+      <li><span class="kicker kicker--wine">Proxy hardship</span>The index uses insurance, clean cooking fuel, sanitation and women's bank-account gaps &mdash; household deprivation, not measured financial stress.</li>
+      <li><span class="kicker kicker--wine">Cross-sectional</span>Associations only, not causes. State averages do not describe individuals.</li>
+      <li><span class="kicker kicker--wine">Small state sample</span>n = <span data-m="state.n"></span> states/UTs. Prefer the district extension for fine detail, and read its weaker fit honestly.</li>
+      <li><span class="kicker kicker--wine">Real-world gap</span>India has no district-level survey measure of &ldquo;frequent mental distress&rdquo;. A real study needs another target or small-area estimation.</li>
+    </ol>
+  </section>
+
+  <footer class="footer">
+    <span class="kicker">India edition · <span data-site="author"></span><span id="project-foot"></span></span>
+    <span class="footer__sources">Data synthetic &middot; Boundaries: Census-2011 based district map (Survey of India extent)</span>
+  </footer>
+</main>
+
+<script src="site.js"></script>
+<script src="india-map.js"></script>
+<script src="data.js"></script>
+<script src="district-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

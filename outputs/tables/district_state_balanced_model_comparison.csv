@@ -1,0 +1,4 @@
+Model,mean_state_RMSE,median_state_RMSE,mean_state_MAE,median_state_MAE
+Combined,1.251255,1.227632,1.024860,0.942178
+Depression only,1.448961,1.379830,1.221982,1.144425
+Hardship only,1.674444,1.546214,1.450866,1.289879

@@ -1,0 +1,4 @@
+term,coefficient,clustered_standard_error,p_value,ci_lower_95,ci_upper_95
+const,8.833394,0.380965,0.000000,8.086703,9.580084
+depression,0.958167,0.087148,0.000000,0.787358,1.128977
+hardship,0.973439,0.126240,0.000000,0.726008,1.220870

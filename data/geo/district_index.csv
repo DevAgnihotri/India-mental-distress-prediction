@@ -1,0 +1,725 @@
+state_name,abbr,district,code,lon,lat
+Andaman and Nicobar Islands,AN,Nicobars,35001,93.7958,7.0268
+Andaman and Nicobar Islands,AN,North and Middle Andaman,35002,92.8775,12.8984
+Andaman and Nicobar Islands,AN,South Andaman,35003,92.6692,11.8582
+Andhra Pradesh,AP,Anantapur,37001,77.5719,14.4829
+Andhra Pradesh,AP,Chittoor,37002,79.0073,13.4665
+Andhra Pradesh,AP,East Godavari,37003,81.8941,17.2721
+Andhra Pradesh,AP,Guntur,37004,80.0828,16.2933
+Andhra Pradesh,AP,Krishna,37005,80.8016,16.5485
+Andhra Pradesh,AP,Kurnool,37006,77.9972,15.5313
+Andhra Pradesh,AP,Prakasam,37007,79.515,15.6188
+Andhra Pradesh,AP,S.P.S. Nellore,37008,79.7388,14.4139
+Andhra Pradesh,AP,Srikakulam,37009,84.0123,18.5916
+Andhra Pradesh,AP,Visakhapatnam,37010,82.6946,17.892
+Andhra Pradesh,AP,Vizianagaram,37011,83.3773,18.4677
+Andhra Pradesh,AP,West Godavari,37012,81.3805,16.9354
+Andhra Pradesh,AP,Y.S.R. Kadapa,37013,78.7809,14.4674
+Arunachal Pradesh,AR,Anjaw,12001,96.8183,28.0701
+Arunachal Pradesh,AR,Changlang,12002,96.3432,27.3636
+Arunachal Pradesh,AR,East Kameng,12003,92.9191,27.5862
+Arunachal Pradesh,AR,East Siang,12004,95.3533,28.0378
+Arunachal Pradesh,AR,Kamle,12005,94.0936,27.7236
+Arunachal Pradesh,AR,Kra Daadi,12006,93.6976,27.9988
+Arunachal Pradesh,AR,Kurung Kumey,12007,93.2004,28.0164
+Arunachal Pradesh,AR,Lepa Rada,12008,94.7341,27.9279
+Arunachal Pradesh,AR,Lohit,12009,96.2799,27.8994
+Arunachal Pradesh,AR,Longding,12010,95.3247,26.8515
+Arunachal Pradesh,AR,Lower Dibang Valley,12011,95.8431,28.2515
+Arunachal Pradesh,AR,Lower Siang,12012,94.6853,27.7684
+Arunachal Pradesh,AR,Lower Subansiri,12013,93.7859,27.5605
+Arunachal Pradesh,AR,Namsai,12014,96.0463,27.7002
+Arunachal Pradesh,AR,Pakke Kessang,12015,93.04,27.107
+Arunachal Pradesh,AR,Papum Pare,12016,93.5874,27.2883
+Arunachal Pradesh,AR,Shi Yomi,12017,94.263,28.6764
+Arunachal Pradesh,AR,Siang,12018,94.8189,28.405
+Arunachal Pradesh,AR,Tawang,12019,91.9616,27.6563
+Arunachal Pradesh,AR,Tirap,12020,95.5326,27.0243
+Arunachal Pradesh,AR,Upper Dibang Valley,12021,95.9078,28.8615
+Arunachal Pradesh,AR,Upper Siang,12022,94.916,28.8365
+Arunachal Pradesh,AR,Upper Subansiri,12023,93.9286,28.2952
+Arunachal Pradesh,AR,West Kameng,12024,92.3887,27.2954
+Arunachal Pradesh,AR,West Siang,12025,94.6241,28.158
+Assam,AS,Baksa,18001,91.356,26.6675
+Assam,AS,Barpeta,18002,90.9993,26.3379
+Assam,AS,Biswanath,18003,93.3793,26.8267
+Assam,AS,Bongaigaon,18004,90.6169,26.3595
+Assam,AS,Cachar,18005,92.8522,24.8076
+Assam,AS,Charaideo,18006,95.0508,27.0621
+Assam,AS,Chirang,18007,90.6007,26.6549
+Assam,AS,Darrang,18008,92.0282,26.4451
+Assam,AS,Dhemaji,18009,94.7829,27.5946
+Assam,AS,Dhubri,18010,90.0363,26.1735
+Assam,AS,Dibrugarh,18011,95.0521,27.365
+Assam,AS,Dima Hasao,18012,93.0325,25.3727
+Assam,AS,Goalpara,18013,90.5861,26.0534
+Assam,AS,Golaghat,18014,93.8349,26.4729
+Assam,AS,Hailakandi,18015,92.5839,24.4885
+Assam,AS,Hojai,18016,92.9783,25.9767
+Assam,AS,Jorhat,18017,94.2617,26.7201
+Assam,AS,Kamrup,18018,91.4105,26.1076
+Assam,AS,Kamrup Metropolitan,18019,91.8925,26.1337
+Assam,AS,Karbi Anglong,18020,93.4013,26.1634
+Assam,AS,Karimganj,18021,92.378,24.5795
+Assam,AS,Kokrajhar,18022,90.1132,26.4966
+Assam,AS,Lakhimpur,18023,94.1468,27.1763
+Assam,AS,Majuli,18024,94.296,27.0017
+Assam,AS,Morigaon,18025,92.2859,26.2823
+Assam,AS,Nagaon,18026,92.7421,26.3607
+Assam,AS,Nalbari,18027,91.3834,26.3833
+Assam,AS,Sivasagar,18028,94.6584,26.9658
+Assam,AS,Sonitpur,18029,92.6967,26.7583
+Assam,AS,South Salmara Mankachar,18030,89.9555,25.818
+Assam,AS,Tinsukia,18031,95.6207,27.5792
+Assam,AS,Udalguri,18032,92.0276,26.7323
+Assam,AS,West Karbi Anglong,18033,92.5313,25.8504
+Bihar,BR,Araria,10001,87.3641,26.1983
+Bihar,BR,Arwal,10002,84.6867,25.1664
+Bihar,BR,Aurangabad,10003,84.4083,24.7946
+Bihar,BR,Banka,10004,86.8415,24.8502
+Bihar,BR,Begusarai,10005,86.1285,25.4977
+Bihar,BR,Bhagalpur,10006,87.0911,25.2689
+Bihar,BR,Bhojpur,10007,84.5419,25.4726
+Bihar,BR,Buxar,10008,84.1001,25.4877
+Bihar,BR,Darbhanga,10009,86.0515,26.0842
+Bihar,BR,East Champaran,10010,84.9224,26.6216
+Bihar,BR,Gaya,10011,84.9376,24.7026
+Bihar,BR,Gopalganj,10012,84.3724,26.4448
+Bihar,BR,Jamui,10013,86.2951,24.7821
+Bihar,BR,Jehanabad,10014,85.0186,25.1564
+Bihar,BR,Kaimur,10015,83.6072,24.9944
+Bihar,BR,Katihar,10016,87.6432,25.5521
+Bihar,BR,Khagaria,10017,86.6035,25.512
+Bihar,BR,Kishanganj,10018,87.9406,26.2928
+Bihar,BR,Lakhisarai,10019,86.1348,25.1564
+Bihar,BR,Madhepura,10020,86.9052,25.8124
+Bihar,BR,Madhubani,10021,86.2208,26.4013
+Bihar,BR,Munger,10022,86.5305,25.2017
+Bihar,BR,Muzaffarpur,10023,85.3246,26.1493
+Bihar,BR,Nalanda,10024,85.4484,25.2271
+Bihar,BR,Nawada,10025,85.5935,24.8144
+Bihar,BR,Patna,10026,85.2282,25.4546
+Bihar,BR,Purnia,10027,87.4031,25.8156
+Bihar,BR,Rohtas,10028,84.0231,24.9784
+Bihar,BR,Saharsa,10029,86.5898,25.8176
+Bihar,BR,Samastipur,10030,85.8619,25.7746
+Bihar,BR,Saran,10031,84.8206,25.9034
+Bihar,BR,Sheikhpura,10032,85.8332,25.1238
+Bihar,BR,Sheohar,10033,85.2991,26.4938
+Bihar,BR,Sitamarhi,10034,85.5544,26.5847
+Bihar,BR,Siwan,10035,84.394,26.1642
+Bihar,BR,Supaul,10036,86.8068,26.2398
+Bihar,BR,Vaishali,10037,85.3666,25.7619
+Bihar,BR,West Champaran,10038,84.3356,27.0808
+Chandigarh,CH,Chandigarh,4001,76.7794,30.7246
+Chhattisgarh,CG,Balod,22001,81.1832,20.7399
+Chhattisgarh,CG,Baloda Bazar,22002,82.3277,21.5787
+Chhattisgarh,CG,Balrampur,22003,83.4994,23.5877
+Chhattisgarh,CG,Bametara,22004,81.5274,21.707
+Chhattisgarh,CG,Bastar,22005,81.8727,19.0843
+Chhattisgarh,CG,Bijapur,22006,80.7813,18.8415
+Chhattisgarh,CG,Bilaspur,22007,82.0706,22.4016
+Chhattisgarh,CG,Dakshin Bastar Dantewada,22008,81.3792,18.8636
+Chhattisgarh,CG,Dhamtari,22009,81.8089,20.5548
+Chhattisgarh,CG,Durg,22010,81.3853,21.2178
+Chhattisgarh,CG,Gariaband,22011,82.2371,20.4462
+Chhattisgarh,CG,Janjgir Champa,22012,82.727,21.9317
+Chhattisgarh,CG,Jashpur,22013,83.8576,22.7979
+Chhattisgarh,CG,Kabeerdham,22014,81.2258,22.0991
+Chhattisgarh,CG,Kondagaon,22015,81.6666,19.7445
+Chhattisgarh,CG,Korba,22016,82.6079,22.5377
+Chhattisgarh,CG,Koriya,22017,82.2333,23.4716
+Chhattisgarh,CG,Mahasamund,22018,82.6099,21.2068
+Chhattisgarh,CG,Mungeli,22019,81.7299,22.2282
+Chhattisgarh,CG,Narayanpur,22020,81.089,19.5699
+Chhattisgarh,CG,Raigarh,22021,83.3026,22.0763
+Chhattisgarh,CG,Raipur,22022,81.8231,21.286
+Chhattisgarh,CG,Rajnandgaon,22023,80.8223,21.0497
+Chhattisgarh,CG,Sukma,22024,81.3472,18.2581
+Chhattisgarh,CG,Surajpur,22025,82.8825,23.3972
+Chhattisgarh,CG,Surguja,22026,83.225,22.9261
+Chhattisgarh,CG,Uttar Bastar Kanker,22027,81.1296,20.1418
+Dadra and Nagar Haveli and Daman and Diu,DD,Dadra and Nagar Haveli,26001,73.0625,20.2065
+Dadra and Nagar Haveli and Daman and Diu,DD,Daman,26002,72.8507,20.4278
+Dadra and Nagar Haveli and Daman and Diu,DD,Diu,26003,70.9657,20.7288
+Delhi,DL,Delhi,7001,77.1142,28.6451
+Goa,GA,North Goa,30001,73.9756,15.5811
+Goa,GA,South Goa,30002,74.1135,15.2176
+Gujarat,GJ,Ahmedabad,24001,72.2434,22.7756
+Gujarat,GJ,Amreli,24002,71.2537,21.4259
+Gujarat,GJ,Anand,24003,72.7866,22.4648
+Gujarat,GJ,Aravalli,24004,73.3308,23.467
+Gujarat,GJ,Banaskantha,24005,72.3319,24.2547
+Gujarat,GJ,Bharuch,24006,72.9376,21.7817
+Gujarat,GJ,Bhavnagar,24007,71.8961,21.5768
+Gujarat,GJ,Botad,24008,71.6924,22.114
+Gujarat,GJ,Chhota Udaipur,24009,73.8716,22.2193
+Gujarat,GJ,Dahod,24010,74.1109,22.8619
+Gujarat,GJ,Dang,24011,73.6997,20.8003
+Gujarat,GJ,Devbhumi Dwarka,24012,69.4624,22.1192
+Gujarat,GJ,Gandhinagar,24013,72.696,23.2586
+Gujarat,GJ,Gir Somnath,24014,70.7714,20.9655
+Gujarat,GJ,Jamnagar,24015,70.209,22.3323
+Gujarat,GJ,Junagadh,24016,70.4082,21.3771
+Gujarat,GJ,Kheda,24017,72.9509,22.837
+Gujarat,GJ,Kutch,24018,69.9023,23.6478
+Gujarat,GJ,Mahisagar,24019,73.65,23.1929
+Gujarat,GJ,Mehsana,24020,72.4696,23.611
+Gujarat,GJ,Morbi,24021,70.9278,22.8359
+Gujarat,GJ,Narmada,24022,73.6492,21.734
+Gujarat,GJ,Navsari,24023,73.1001,20.8121
+Gujarat,GJ,Panchmahal,24024,73.6256,22.7229
+Gujarat,GJ,Patan,24025,71.758,23.7738
+Gujarat,GJ,Porbandar,24026,69.7746,21.6627
+Gujarat,GJ,Rajkot,24027,70.7519,22.027
+Gujarat,GJ,Sabarkantha,24028,73.0325,23.7972
+Gujarat,GJ,Surat,24029,73.0757,21.2625
+Gujarat,GJ,Surendranagar,24030,71.601,22.78
+Gujarat,GJ,Tapi,24031,73.6262,21.1928
+Gujarat,GJ,Vadodara,24032,73.243,22.2419
+Gujarat,GJ,Valsad,24033,73.1208,20.4252
+Gujarat,GJ,Vav-Tharad,24034,71.6209,24.3305
+Haryana,HR,Ambala,6001,76.934,30.3331
+Haryana,HR,Bhiwani,6002,75.8946,28.7879
+Haryana,HR,Charkhi Dadri,6003,76.1565,28.5783
+Haryana,HR,Faridabad,6004,77.3412,28.3548
+Haryana,HR,Fatehabad,6005,75.5771,29.5754
+Haryana,HR,Gurugram,6006,76.9431,28.3692
+Haryana,HR,Hisar,6007,75.8244,29.2192
+Haryana,HR,Jhajjar,6008,76.6527,28.606
+Haryana,HR,Jind,6009,76.3152,29.4351
+Haryana,HR,Kaithal,6010,76.4148,29.8056
+Haryana,HR,Karnal,6011,76.8984,29.6902
+Haryana,HR,Kurukshetra,6012,76.7779,30.0393
+Haryana,HR,Mahendragarh,6013,76.1405,28.1699
+Haryana,HR,Nuh,6014,77.051,27.9922
+Haryana,HR,Palwal,6015,77.3306,28.0546
+Haryana,HR,Panchkula,6016,76.9785,30.6789
+Haryana,HR,Panipat,6017,76.9341,29.3378
+Haryana,HR,Rewari,6018,76.5412,28.2387
+Haryana,HR,Rohtak,6019,76.5319,28.9157
+Haryana,HR,Sirsa,6020,74.9079,29.6202
+Haryana,HR,Sonipat,6021,76.8816,29.0556
+Haryana,HR,Yamunanagar,6022,77.3035,30.2353
+Himachal Pradesh,HP,Bilaspur,2001,76.6585,31.3755
+Himachal Pradesh,HP,Chamba,2002,76.3488,32.6812
+Himachal Pradesh,HP,Hamirpur,2003,76.5284,31.6687
+Himachal Pradesh,HP,Kangra,2004,76.3159,32.1109
+Himachal Pradesh,HP,Kinnaur,2005,78.4033,31.6011
+Himachal Pradesh,HP,Kullu,2006,77.3991,31.8997
+Himachal Pradesh,HP,Lahaul and Spiti,2007,77.6194,32.4799
+Himachal Pradesh,HP,Mandi,2008,76.9913,31.6348
+Himachal Pradesh,HP,Shimla,2009,77.6398,31.1904
+Himachal Pradesh,HP,Sirmaur,2010,77.4276,30.6661
+Himachal Pradesh,HP,Solan,2011,76.9096,31.0458
+Himachal Pradesh,HP,Una,2012,76.2093,31.5835
+Jammu and Kashmir,JK,Anantnag,1001,75.3218,33.8278
+Jammu and Kashmir,JK,Bandipora,1002,74.872,34.4911
+Jammu and Kashmir,JK,Baramulla,1003,74.3068,34.1624
+Jammu and Kashmir,JK,Budgam,1004,74.6406,33.9243
+Jammu and Kashmir,JK,Doda,1005,75.7054,33.089
+Jammu and Kashmir,JK,Ganderbal,1006,75.0285,34.2806
+Jammu and Kashmir,JK,Jammu,1007,74.7502,32.7965
+Jammu and Kashmir,JK,Kathua,1008,75.5866,32.5824
+Jammu and Kashmir,JK,Kishtwar,1009,75.966,33.5502
+Jammu and Kashmir,JK,Kulgam,1010,74.8474,33.6026
+Jammu and Kashmir,JK,Kupwara,1011,74.2141,34.5248
+Jammu and Kashmir,JK,Mirpur,1012,73.9323,33.2533
+Jammu and Kashmir,JK,Muzaffarabad,1013,73.9154,34.5887
+Jammu and Kashmir,JK,Pulwama,1014,75.0162,33.9381
+Jammu and Kashmir,JK,Punch,1015,74.0166,33.802
+Jammu and Kashmir,JK,Rajouri,1016,74.3877,33.2708
+Jammu and Kashmir,JK,Ramban,1017,75.1921,33.3259
+Jammu and Kashmir,JK,Reasi,1018,74.8516,33.2236
+Jammu and Kashmir,JK,Samba,1019,75.0905,32.5803
+Jammu and Kashmir,JK,Shopiyan,1020,74.822,33.7297
+Jammu and Kashmir,JK,Srinagar,1021,74.9177,34.1172
+Jammu and Kashmir,JK,Udhampur,1022,75.3039,32.9011
+Jharkhand,JH,Bokaro,20001,85.9967,23.6975
+Jharkhand,JH,Chatra,20002,84.8771,24.1812
+Jharkhand,JH,Deoghar,20003,86.734,24.3325
+Jharkhand,JH,Dhanbad,20004,86.4762,23.8302
+Jharkhand,JH,Dumka,20005,87.2626,24.3208
+Jharkhand,JH,East Singhbhum,20006,86.4435,22.5866
+Jharkhand,JH,Garhwa,20007,83.6957,24.1033
+Jharkhand,JH,Giridih,20008,86.1085,24.2919
+Jharkhand,JH,Godda,20009,87.312,24.8534
+Jharkhand,JH,Gumla,20010,84.5257,23.1025
+Jharkhand,JH,Hazaribagh,20011,85.4148,24.057
+Jharkhand,JH,Jamtara,20012,86.9037,23.9827
+Jharkhand,JH,Khunti,20013,85.261,22.9925
+Jharkhand,JH,Koderma,20014,85.6593,24.4929
+Jharkhand,JH,Latehar,20015,84.4397,23.7147
+Jharkhand,JH,Lohardaga,20016,84.6742,23.475
+Jharkhand,JH,Pakur,20017,87.664,24.5598
+Jharkhand,JH,Palamu,20018,84.1694,24.2023
+Jharkhand,JH,Ramgarh,20019,85.5586,23.6314
+Jharkhand,JH,Ranchi,20020,85.3665,23.3304
+Jharkhand,JH,Sahibganj,20021,87.6766,25.0073
+Jharkhand,JH,Saraikela-Kharsawan,20022,85.9565,22.8525
+Jharkhand,JH,Simdega,20023,84.5589,22.58
+Jharkhand,JH,West Singhbhum,20024,85.5206,22.4229
+Karnataka,KA,Bagalkote,29001,75.629,16.2145
+Karnataka,KA,Ballari,29002,76.5263,15.1053
+Karnataka,KA,Belagavi,29003,74.822,16.1197
+Karnataka,KA,Bengaluru Rural,29004,77.5711,13.2293
+Karnataka,KA,Bengaluru Urban,29005,77.5966,12.9549
+Karnataka,KA,Bidar,29006,77.2219,17.9545
+Karnataka,KA,Chamarajanagara,29007,77.104,11.9618
+Karnataka,KA,Chikkaballapura,29008,77.842,13.5852
+Karnataka,KA,Chikkamagaluru,29009,75.6915,13.4537
+Karnataka,KA,Chitradurga,29010,76.5132,14.163
+Karnataka,KA,Dakshina Kannada,29011,75.2492,12.8486
+Karnataka,KA,Davanagere,29012,75.9509,14.4033
+Karnataka,KA,Dharwad,29013,75.1561,15.3876
+Karnataka,KA,Gadag,29014,75.6649,15.4336
+Karnataka,KA,Hassan,29015,76.1071,12.9959
+Karnataka,KA,Haveri,29016,75.424,14.733
+Karnataka,KA,Kalaburagi,29017,76.8587,17.257
+Karnataka,KA,Kodagu,29018,75.803,12.3244
+Karnataka,KA,Kolar,29019,78.2162,13.1403
+Karnataka,KA,Koppal,29020,76.2242,15.5607
+Karnataka,KA,Mandya,29021,76.794,12.6165
+Karnataka,KA,Mysuru,29022,76.4499,12.2105
+Karnataka,KA,Raichur,29023,76.8968,16.0932
+Karnataka,KA,Ramanagara,29024,77.3363,12.6814
+Karnataka,KA,Shivamogga,29025,75.2155,14.0463
+Karnataka,KA,Tumakuru,29026,76.8982,13.4258
+Karnataka,KA,Udupi,29027,74.8734,13.4968
+Karnataka,KA,Uttara Kannada,29028,74.6182,14.7955
+Karnataka,KA,Vijayapura,29029,75.9464,16.7975
+Karnataka,KA,Yadgir,29030,76.9124,16.6256
+Kerala,KL,Alappuzha,32001,76.4548,9.4148
+Kerala,KL,Ernakulam,32002,76.5451,10.0806
+Kerala,KL,Idukki,32003,77.0549,9.8479
+Kerala,KL,Kannur,32004,75.5291,11.9975
+Kerala,KL,Kasaragod,32005,75.1594,12.4495
+Kerala,KL,Kollam,32006,76.8696,8.9601
+Kerala,KL,Kottayam,32007,76.6418,9.6405
+Kerala,KL,Kozhikode,32008,75.8305,11.4858
+Kerala,KL,Malappuram,32009,76.1548,11.1368
+Kerala,KL,Palakkad,32010,76.555,10.7935
+Kerala,KL,Pathanamthitta,32011,76.9361,9.2884
+Kerala,KL,Thiruvananthapuram,32012,77.015,8.6072
+Kerala,KL,Thrissur,32013,76.318,10.4682
+Kerala,KL,Wayanad,32014,76.1013,11.7077
+Ladakh,LA,Kargil,38001,76.4968,33.8958
+Ladakh,LA,Leh,38002,76.804,35.0379
+Lakshadweep,LD,Lakshadweep,31001,73.0383,8.2708
+Madhya Pradesh,MP,Agar Malwa,23001,76.0909,23.8002
+Madhya Pradesh,MP,Alirajpur,23002,74.3631,22.3151
+Madhya Pradesh,MP,Anuppur,23003,81.6872,23.0577
+Madhya Pradesh,MP,Ashoknagar,23004,77.8775,24.6057
+Madhya Pradesh,MP,Balaghat,23005,80.3616,21.8828
+Madhya Pradesh,MP,Barwani,23006,75.0191,21.7872
+Madhya Pradesh,MP,Betul,23007,77.8737,21.8836
+Madhya Pradesh,MP,Bhind,23008,78.7259,26.4165
+Madhya Pradesh,MP,Bhopal,23009,77.3909,23.469
+Madhya Pradesh,MP,Burhanpur,23010,76.3736,21.3705
+Madhya Pradesh,MP,Chhatarpur,23011,79.6679,24.8047
+Madhya Pradesh,MP,Chhindwara,23012,78.853,22.1252
+Madhya Pradesh,MP,Damoh,23013,79.5287,23.8127
+Madhya Pradesh,MP,Datia,23014,78.61,25.8414
+Madhya Pradesh,MP,Dewas,23015,76.4609,22.7438
+Madhya Pradesh,MP,Dhar,23016,75.1029,22.5003
+Madhya Pradesh,MP,Dindori,23017,81.0453,22.8938
+Madhya Pradesh,MP,Guna,23018,77.1953,24.5517
+Madhya Pradesh,MP,Gwalior,23019,78.1351,26.0403
+Madhya Pradesh,MP,Harda,23020,77.1213,22.2316
+Madhya Pradesh,MP,Hoshangabad,23021,78.0012,22.5974
+Madhya Pradesh,MP,Indore,23022,75.7809,22.7134
+Madhya Pradesh,MP,Jabalpur,23023,79.972,23.2371
+Madhya Pradesh,MP,Jhabua,23024,74.6684,22.8892
+Madhya Pradesh,MP,Katni,23025,80.4086,23.7526
+Madhya Pradesh,MP,Khandwa,23026,76.5662,21.9331
+Madhya Pradesh,MP,Khargone,23027,75.7715,21.9175
+Madhya Pradesh,MP,Mandla,23028,80.513,22.6379
+Madhya Pradesh,MP,Mandsaur,23029,75.4051,24.1997
+Madhya Pradesh,MP,Morena,23030,77.8671,26.4177
+Madhya Pradesh,MP,Narsinghpur,23031,79.0924,22.9416
+Madhya Pradesh,MP,Neemuch,23032,75.1414,24.5864
+Madhya Pradesh,MP,Niwari,23033,78.7538,25.2737
+Madhya Pradesh,MP,Panna,23034,80.1928,24.4167
+Madhya Pradesh,MP,Raisen,23035,78.1174,23.2242
+Madhya Pradesh,MP,Rajgarh,23036,76.7315,23.8634
+Madhya Pradesh,MP,Ratlam,23037,75.0793,23.4975
+Madhya Pradesh,MP,Rewa,23038,81.5905,24.7575
+Madhya Pradesh,MP,Sagar,23039,78.758,23.8582
+Madhya Pradesh,MP,Satna,23040,80.8378,24.5365
+Madhya Pradesh,MP,Sehore,23041,77.1242,22.9872
+Madhya Pradesh,MP,Seoni,23042,79.6902,22.3165
+Madhya Pradesh,MP,Shahdol,23043,81.4736,23.632
+Madhya Pradesh,MP,Shajapur,23044,76.5697,23.3715
+Madhya Pradesh,MP,Sheopur,23045,77.002,25.7497
+Madhya Pradesh,MP,Shivpuri,23046,77.8113,25.3679
+Madhya Pradesh,MP,Sidhi,23047,81.8261,24.2217
+Madhya Pradesh,MP,Singrauli,23048,82.4192,24.2166
+Madhya Pradesh,MP,Tikamgarh,23049,79.0132,24.8852
+Madhya Pradesh,MP,Ujjain,23050,75.6675,23.3318
+Madhya Pradesh,MP,Umaria,23051,80.9772,23.5641
+Madhya Pradesh,MP,Vidisha,23052,77.8127,23.8933
+Maharashtra,MH,Ahmednagar,27001,74.6706,19.2032
+Maharashtra,MH,Akola,27002,77.0589,20.7501
+Maharashtra,MH,Amravati,27003,77.5696,21.1843
+Maharashtra,MH,Aurangabad,27004,75.2744,20.0242
+Maharashtra,MH,Beed,27005,75.8319,18.947
+Maharashtra,MH,Bhandara,27006,79.7583,21.1214
+Maharashtra,MH,Buldhana,27007,76.4083,20.5174
+Maharashtra,MH,Chandrapur,27008,79.4398,20.1147
+Maharashtra,MH,Dhule,27009,74.5984,21.1092
+Maharashtra,MH,Gadchiroli,27010,80.2462,19.7884
+Maharashtra,MH,Gondia,27011,80.2134,21.1578
+Maharashtra,MH,Hingoli,27012,77.0926,19.6236
+Maharashtra,MH,Jalgaon,27013,75.4912,20.9362
+Maharashtra,MH,Jalna,27014,75.9789,19.8113
+Maharashtra,MH,Kolhapur,27015,74.1594,16.4752
+Maharashtra,MH,Latur,27016,76.7652,18.3768
+Maharashtra,MH,Mumbai,27017,72.8756,19.0932
+Maharashtra,MH,Nagpur,27018,79.0849,21.1795
+Maharashtra,MH,Nanded,27019,77.6196,19.1177
+Maharashtra,MH,Nandurbar,27020,74.2158,21.5508
+Maharashtra,MH,Nashik,27021,74.0714,20.2574
+Maharashtra,MH,Osmanabad,27022,76.0443,18.1909
+Maharashtra,MH,Palghar,27023,73.0097,19.7953
+Maharashtra,MH,Parbhani,27024,76.6745,19.2656
+Maharashtra,MH,Pune,27025,74.0645,18.5687
+Maharashtra,MH,Raigad,27026,73.2174,18.5162
+Maharashtra,MH,Ratnagiri,27027,73.4615,17.2691
+Maharashtra,MH,Sangli,27028,74.7744,17.1122
+Maharashtra,MH,Satara,27029,74.178,17.6668
+Maharashtra,MH,Sindhudurg,27030,73.7422,16.1264
+Maharashtra,MH,Solapur,27031,75.4856,17.7958
+Maharashtra,MH,Thane,27032,73.3206,19.3624
+Maharashtra,MH,Wardha,27033,78.5879,20.7982
+Maharashtra,MH,Washim,27034,77.2145,20.2346
+Maharashtra,MH,Yavatmal,27035,78.1625,20.0852
+Manipur,MN,Bishnupur,14001,93.7879,24.515
+Manipur,MN,Chandel,14002,94.0132,24.1427
+Manipur,MN,Churachandpur,14003,93.6053,24.2862
+Manipur,MN,Imphal East,14004,94.0155,24.8223
+Manipur,MN,Imphal West,14005,93.8629,24.7544
+Manipur,MN,Jiribam,14006,93.1488,24.6701
+Manipur,MN,Kakching,14007,93.9122,24.4366
+Manipur,MN,Kamjong,14008,94.4308,24.8253
+Manipur,MN,Kangpokpi,14009,93.9751,25.0206
+Manipur,MN,Noney,14010,93.4884,24.682
+Manipur,MN,Pherzawl,14011,93.2205,24.3043
+Manipur,MN,Senapati,14012,94.1223,25.3909
+Manipur,MN,Tamenglong,14013,93.5554,25.0448
+Manipur,MN,Tengnoupal,14014,94.2243,24.4243
+Manipur,MN,Thoubal,14015,94.0026,24.6104
+Manipur,MN,Ukhrul,14016,94.4229,25.2245
+Meghalaya,ML,East Garo Hills,17001,90.6398,25.6259
+Meghalaya,ML,East Jaintia Hills,17002,92.464,25.2599
+Meghalaya,ML,East Khasi Hills,17003,91.7972,25.3845
+Meghalaya,ML,North Garo Hills,17004,90.6765,25.8597
+Meghalaya,ML,Ribhoi,17005,91.8812,25.8737
+Meghalaya,ML,South Garo Hills,17006,90.578,25.3004
+Meghalaya,ML,South West Garo Hills,17007,89.9939,25.4465
+Meghalaya,ML,South West Khasi Hills,17008,91.2358,25.3224
+Meghalaya,ML,West Garo Hills,17009,90.1978,25.6472
+Meghalaya,ML,West Jaintia Hills,17010,92.2849,25.4885
+Meghalaya,ML,West Khasi Hills,17011,91.2571,25.6044
+Mizoram,MZ,Aizawl,15001,92.8904,23.8179
+Mizoram,MZ,Champhai,15002,93.2762,23.7614
+Mizoram,MZ,Hnahthial,15003,92.9889,22.9453
+Mizoram,MZ,Khawzawl,15004,93.1899,23.4959
+Mizoram,MZ,Kolasib,15005,92.7304,24.2005
+Mizoram,MZ,Lawngtlai,15006,92.7136,22.3872
+Mizoram,MZ,Lunglei,15007,92.6537,22.978
+Mizoram,MZ,Mamit,15008,92.4649,23.7502
+Mizoram,MZ,Saiha,15009,93.0132,22.3825
+Mizoram,MZ,Serchhip,15010,92.9575,23.2641
+Nagaland,NL,Dimapur,13001,93.787,25.7721
+Nagaland,NL,Kiphire,13002,94.8167,25.8561
+Nagaland,NL,Kohima,13003,94.1074,25.7723
+Nagaland,NL,Longleng,13004,94.7989,26.5556
+Nagaland,NL,Mokokchung,13005,94.5349,26.473
+Nagaland,NL,Mon,13006,95.0196,26.6837
+Nagaland,NL,Peren,13007,93.6172,25.4916
+Nagaland,NL,Phek,13008,94.5342,25.6479
+Nagaland,NL,Tuensang,13009,94.8885,26.1783
+Nagaland,NL,Wokha,13010,94.2016,26.2037
+Nagaland,NL,Zunheboto,13011,94.4847,26.0041
+Odisha,OR,Angul,21001,84.91,20.9899
+Odisha,OR,Balangir,21002,83.1709,20.5815
+Odisha,OR,Balasore,21003,86.9129,21.4945
+Odisha,OR,Bargarh,21004,83.3464,21.2164
+Odisha,OR,Bhadrak,21005,86.6311,20.9849
+Odisha,OR,Boudh,21006,84.171,20.6457
+Odisha,OR,Cuttack,21007,85.6993,20.4516
+Odisha,OR,Deogarh,21008,84.7817,21.4708
+Odisha,OR,Dhenkanal,21009,85.5233,20.8286
+Odisha,OR,Gajapati,21010,84.1639,19.184
+Odisha,OR,Ganjam,21011,84.6756,19.6214
+Odisha,OR,Jagatsinghpur,21012,86.3376,20.2223
+Odisha,OR,Jajpur,21013,86.1549,20.8446
+Odisha,OR,Jharsuguda,21014,83.9698,21.809
+Odisha,OR,Kalahandi,21015,83.1059,19.864
+Odisha,OR,Kandhamal,21016,84.0476,20.1298
+Odisha,OR,Kendrapara,21017,86.6138,20.5565
+Odisha,OR,Kendujhar,21018,85.7066,21.5341
+Odisha,OR,Khordha,21019,85.5141,20.0901
+Odisha,OR,Koraput,21020,82.7149,18.8139
+Odisha,OR,Malkangiri,21021,81.9467,18.257
+Odisha,OR,Mayurbhanj,21022,86.4101,21.8956
+Odisha,OR,Nabarangapur,21023,82.3336,19.5758
+Odisha,OR,Nayagarh,21024,85.0017,20.2136
+Odisha,OR,Nuapada,21025,82.5755,20.4686
+Odisha,OR,Puri,21026,85.7275,19.8782
+Odisha,OR,Rayagada,21027,83.5191,19.3645
+Odisha,OR,Sambalpur,21028,84.2774,21.4525
+Odisha,OR,Subarnapur,21029,83.8259,20.9319
+Odisha,OR,Sundargarh,21030,84.5027,22.0794
+Puducherry,PY,Karaikal,34001,79.7994,10.9362
+Puducherry,PY,Mahe,34002,75.5446,11.7269
+Puducherry,PY,Puducherry,34003,79.7761,11.9032
+Puducherry,PY,Yanam,34004,82.2353,16.7204
+Punjab,PB,Amritsar,3001,74.8973,31.7025
+Punjab,PB,Barnala,3002,75.5003,30.3898
+Punjab,PB,Bathinda,3003,75.0407,30.1919
+Punjab,PB,Faridkot,3004,74.7753,30.6169
+Punjab,PB,Fatehgarh Sahib,3005,76.3779,30.6445
+Punjab,PB,Fazilka,3006,74.1652,30.2793
+Punjab,PB,Ferozepur,3007,74.6991,30.9149
+Punjab,PB,Gurdaspur,3008,75.2904,31.9103
+Punjab,PB,Hoshiarpur,3009,75.8576,31.623
+Punjab,PB,Jalandhar,3010,75.5755,31.212
+Punjab,PB,Kapurthala,3011,75.3172,31.3653
+Punjab,PB,Ludhiana,3012,75.8347,30.8061
+Punjab,PB,Mansa,3013,75.4332,29.919
+Punjab,PB,Moga,3014,75.1718,30.767
+Punjab,PB,Pathankot,3015,75.6218,32.2986
+Punjab,PB,Patiala,3016,76.3481,30.2832
+Punjab,PB,Rupnagar,3017,76.487,31.0637
+Punjab,PB,S.A.S. Nagar,3018,76.7367,30.6897
+Punjab,PB,Sangrur,3019,75.8697,30.2135
+Punjab,PB,Shahid Bhagat Singh Nagar,3020,76.1458,31.1125
+Punjab,PB,Sri Muktsar Sahib,3021,74.5395,30.2968
+Punjab,PB,Tarn Taran,3022,74.8476,31.3417
+Rajasthan,RJ,Ajmer,8001,74.7794,26.2401
+Rajasthan,RJ,Alwar,8002,76.6024,27.5904
+Rajasthan,RJ,Banswara,8003,74.36,23.478
+Rajasthan,RJ,Baran,8004,76.7515,25.0012
+Rajasthan,RJ,Barmer,8005,71.4758,25.7331
+Rajasthan,RJ,Bharatpur,8006,77.2765,27.2557
+Rajasthan,RJ,Bhilwara,8007,74.7298,25.4822
+Rajasthan,RJ,Bikaner,8008,73.1752,28.1773
+Rajasthan,RJ,Bundi,8009,75.7929,25.4887
+Rajasthan,RJ,Chittorgarh,8010,74.5902,24.8185
+Rajasthan,RJ,Churu,8011,74.6982,28.3464
+Rajasthan,RJ,Dausa,8012,76.5215,26.8699
+Rajasthan,RJ,Dholpur,8013,77.6989,26.6816
+Rajasthan,RJ,Dungarpur,8014,73.8493,23.7322
+Rajasthan,RJ,Ganganagar,8015,73.5716,29.3952
+Rajasthan,RJ,Hanumangarh,8016,74.5699,29.265
+Rajasthan,RJ,Jaipur,8017,75.7127,26.9725
+Rajasthan,RJ,Jaisalmer,8018,70.9038,27.0762
+Rajasthan,RJ,Jalore,8019,72.2119,25.1019
+Rajasthan,RJ,Jhalawar,8020,76.19,24.3347
+Rajasthan,RJ,Jhunjhunu,8021,75.552,28.0905
+Rajasthan,RJ,Jodhpur,8022,72.7866,26.7447
+Rajasthan,RJ,Karauli,8023,76.9594,26.5184
+Rajasthan,RJ,Kota,8024,76.1026,25.1154
+Rajasthan,RJ,Nagaur,8025,74.1695,27.0661
+Rajasthan,RJ,Pali,8026,73.5133,25.7
+Rajasthan,RJ,Pratapgarh,8027,74.65,24.0262
+Rajasthan,RJ,Rajsamand,8028,73.8811,25.2123
+Rajasthan,RJ,Sawai Madhopur,8029,76.4639,26.2234
+Rajasthan,RJ,Sikar,8030,75.2848,27.633
+Rajasthan,RJ,Sirohi,8031,72.7795,24.7621
+Rajasthan,RJ,Tonk,8032,75.6628,26.1478
+Rajasthan,RJ,Udaipur,8033,73.6893,24.419
+Sikkim,SK,East Sikkim,11001,88.6714,27.2892
+Sikkim,SK,North Sikkim,11002,88.533,27.7399
+Sikkim,SK,South Sikkim,11003,88.3774,27.2843
+Sikkim,SK,West Sikkim,11004,88.1664,27.3481
+Tamil Nadu,TN,Ariyalur,33001,79.2443,11.1637
+Tamil Nadu,TN,Chengalpattu,33002,79.9984,12.5747
+Tamil Nadu,TN,Chennai,33003,80.2305,13.0081
+Tamil Nadu,TN,Coimbatore,33004,76.9757,10.878
+Tamil Nadu,TN,Cuddalore,33005,79.4513,11.5401
+Tamil Nadu,TN,Dharmapuri,33006,78.1977,12.0938
+Tamil Nadu,TN,Dindigul,33007,77.8189,10.3869
+Tamil Nadu,TN,Erode,33008,77.4128,11.5243
+Tamil Nadu,TN,Kallakurichi,33009,79.0161,11.7981
+Tamil Nadu,TN,Kancheepuram,33010,79.8326,12.8315
+Tamil Nadu,TN,Kanyakumari,33011,77.3581,8.3083
+Tamil Nadu,TN,Karur,33012,78.1361,10.8452
+Tamil Nadu,TN,Krishnagiri,33013,78.0313,12.4911
+Tamil Nadu,TN,Madurai,33014,78.0094,9.927
+Tamil Nadu,TN,Nagapattinam,33015,79.7453,10.559
+Tamil Nadu,TN,Namakkal,33016,78.1403,11.3186
+Tamil Nadu,TN,Nilgiris,33017,76.6447,11.4559
+Tamil Nadu,TN,Perambalur,33018,78.897,11.2733
+Tamil Nadu,TN,Pudukkottai,33019,78.8805,10.3619
+Tamil Nadu,TN,Ramanathapuram,33020,78.6807,9.4466
+Tamil Nadu,TN,Ranipet,33021,79.4583,12.9563
+Tamil Nadu,TN,Salem,33022,78.2291,11.6743
+Tamil Nadu,TN,Sivaganga,33023,78.5878,9.9273
+Tamil Nadu,TN,Tenkasi,33024,77.4563,9.0868
+Tamil Nadu,TN,Thanjavur,33025,79.2409,10.6651
+Tamil Nadu,TN,Theni,33026,77.437,9.8846
+Tamil Nadu,TN,Thiruvallur,33027,79.9461,13.2338
+Tamil Nadu,TN,Thiruvarur,33028,79.5226,10.7066
+Tamil Nadu,TN,Thoothukkudi,33029,78.0053,8.8943
+Tamil Nadu,TN,Tiruchirappalli,33030,78.5762,10.9033
+Tamil Nadu,TN,Tirunelveli,33031,77.6053,8.573
+Tamil Nadu,TN,Tirupathur,33032,78.6325,12.5795
+Tamil Nadu,TN,Tiruppur,33033,77.4083,10.8409
+Tamil Nadu,TN,Tiruvannamalai,33034,79.1652,12.4333
+Tamil Nadu,TN,Vellore,33035,78.9471,12.9034
+Tamil Nadu,TN,Viluppuram,33036,79.5358,12.1203
+Tamil Nadu,TN,Virudhunagar,33037,77.9003,9.4981
+Telangana,TS,Adilabad,36001,78.5676,19.5232
+Telangana,TS,Bhadradri Kothagudem,36002,80.7103,17.698
+Telangana,TS,Hyderabad,36003,78.4622,17.3924
+Telangana,TS,Jagtial,36004,78.8748,18.8323
+Telangana,TS,Jangaon,36005,79.2739,17.7347
+Telangana,TS,Jayashankar Bhupalapally,36006,79.9276,18.5067
+Telangana,TS,Jogulamba Gadwal,36007,77.7851,16.0678
+Telangana,TS,Kamareddy,36008,78.0576,18.3198
+Telangana,TS,Karimnagar,36009,79.2277,18.3817
+Telangana,TS,Khammam,36010,80.3645,17.2046
+Telangana,TS,Komaram Bheem,36011,79.4174,19.357
+Telangana,TS,Mahabubabad,36012,79.9801,17.6638
+Telangana,TS,Mahabubnagar,36013,77.9911,16.7512
+Telangana,TS,Mancherial,36014,79.5192,18.9937
+Telangana,TS,Medak,36015,78.2687,17.9541
+Telangana,TS,Medchal Malkajgiri,36016,78.5561,17.5413
+Telangana,TS,Mulugu,36017,80.3261,18.2921
+Telangana,TS,Nagarkurnool,36018,78.5933,16.3882
+Telangana,TS,Nalgonda,36019,79.1946,16.8746
+Telangana,TS,Narayanpet,36020,77.5839,16.6415
+Telangana,TS,Nirmal,36021,78.3166,19.1147
+Telangana,TS,Nizamabad,36022,78.2084,18.7006
+Telangana,TS,Peddapalli,36023,79.4547,18.6218
+Telangana,TS,Rajanna Sircilla,36024,78.7591,18.4115
+Telangana,TS,Ranga Reddy,36025,78.415,17.1264
+Telangana,TS,Sangareddy,36026,77.8754,17.7775
+Telangana,TS,Siddipet,36027,78.8468,18.0074
+Telangana,TS,Suryapet,36028,79.7532,17.0868
+Telangana,TS,Vikarabad,36029,77.7434,17.253
+Telangana,TS,Wanaparthy,36030,78.0459,16.288
+Telangana,TS,Warangal Rural,36031,79.7524,17.9226
+Telangana,TS,Warangal Urban,36032,79.4788,18.0252
+Telangana,TS,Yadadri Bhuvanagiri,36033,78.982,17.4537
+Tripura,TR,Dhalai,16001,91.9235,23.8415
+Tripura,TR,Gomati,16002,91.6203,23.5323
+Tripura,TR,Khowai,16003,91.6539,23.9475
+Tripura,TR,North Tripura,16004,92.2072,24.1102
+Tripura,TR,Sipahijala,16005,91.3275,23.5926
+Tripura,TR,South Tripura,16006,91.6117,23.1943
+Tripura,TR,Unokoti,16007,92.0435,24.1975
+Tripura,TR,West Tripura,16008,91.3966,23.8793
+Uttar Pradesh,UP,Agra,9001,78.0712,27.0344
+Uttar Pradesh,UP,Aligarh,9002,78.0716,27.9266
+Uttar Pradesh,UP,Ambedkar Nagar,9003,82.6664,26.4226
+Uttar Pradesh,UP,Amethi,9004,81.6349,26.2904
+Uttar Pradesh,UP,Amroha,9005,78.3332,28.8071
+Uttar Pradesh,UP,Auraiya,9006,79.4786,26.6582
+Uttar Pradesh,UP,Ayodhya,9007,82.0013,26.6551
+Uttar Pradesh,UP,Azamgarh,9008,83.0632,26.0457
+Uttar Pradesh,UP,Baghpat,9009,77.3101,29.0683
+Uttar Pradesh,UP,Bahraich,9010,81.4904,27.7026
+Uttar Pradesh,UP,Ballia,9011,84.1035,25.8724
+Uttar Pradesh,UP,Balrampur,9012,82.3724,27.4881
+Uttar Pradesh,UP,Banda,9013,80.5498,25.472
+Uttar Pradesh,UP,Barabanki,9014,81.3336,26.9384
+Uttar Pradesh,UP,Bareilly,9015,79.4297,28.4613
+Uttar Pradesh,UP,Basti,9016,82.6238,26.8189
+Uttar Pradesh,UP,Bhadohi,9017,82.4585,25.3507
+Uttar Pradesh,UP,Bijnor,9018,78.3902,29.3869
+Uttar Pradesh,UP,Budaun,9019,79.0438,28.0745
+Uttar Pradesh,UP,Bulandshahr,9020,78.011,28.3641
+Uttar Pradesh,UP,Chandauli,9021,83.2582,25.1341
+Uttar Pradesh,UP,Chitrakoot,9022,81.0825,25.214
+Uttar Pradesh,UP,Deoria,9023,83.838,26.4172
+Uttar Pradesh,UP,Etah,9024,78.7245,27.5183
+Uttar Pradesh,UP,Etawah,9025,79.0924,26.7704
+Uttar Pradesh,UP,Farrukhabad,9026,79.4571,27.4275
+Uttar Pradesh,UP,Fatehpur,9027,80.8082,25.8786
+Uttar Pradesh,UP,Firozabad,9028,78.5286,27.1871
+Uttar Pradesh,UP,Gautam Buddha Nagar,9029,77.5541,28.3864
+Uttar Pradesh,UP,Ghaziabad,9030,77.4647,28.7667
+Uttar Pradesh,UP,Ghazipur,9031,83.5562,25.6255
+Uttar Pradesh,UP,Gonda,9032,82.0237,27.082
+Uttar Pradesh,UP,Gorakhpur,9033,83.3562,26.658
+Uttar Pradesh,UP,Hamirpur,9034,79.856,25.7441
+Uttar Pradesh,UP,Hapur,9035,77.8878,28.7184
+Uttar Pradesh,UP,Hardoi,9036,80.158,27.3326
+Uttar Pradesh,UP,Hathras,9037,78.1594,27.5749
+Uttar Pradesh,UP,Jalaun,9038,79.3869,26.0812
+Uttar Pradesh,UP,Jaunpur,9039,82.5778,25.7521
+Uttar Pradesh,UP,Jhansi,9040,78.9455,25.5032
+Uttar Pradesh,UP,Kannauj,9041,79.6853,27.0144
+Uttar Pradesh,UP,Kanpur Dehat,9042,79.8491,26.4388
+Uttar Pradesh,UP,Kanpur Nagar,9043,80.2055,26.392
+Uttar Pradesh,UP,Kasganj,9044,78.8423,27.7772
+Uttar Pradesh,UP,Kaushambi,9045,81.4132,25.5026
+Uttar Pradesh,UP,Kushinagar,9046,83.9308,26.8577
+Uttar Pradesh,UP,Lakhimpur Kheri,9047,80.668,28.1215
+Uttar Pradesh,UP,Lalitpur,9048,78.5645,24.6546
+Uttar Pradesh,UP,Lucknow,9049,80.9038,26.8411
+Uttar Pradesh,UP,Maharajganj,9050,83.5343,27.2022
+Uttar Pradesh,UP,Mahoba,9051,79.7291,25.3627
+Uttar Pradesh,UP,Mainpuri,9052,79.0496,27.1834
+Uttar Pradesh,UP,Mathura,9053,77.626,27.6015
+Uttar Pradesh,UP,Mau,9054,83.5624,26.0505
+Uttar Pradesh,UP,Meerut,9055,77.7883,29.0337
+Uttar Pradesh,UP,Mirzapur,9056,82.6103,24.9867
+Uttar Pradesh,UP,Moradabad,9057,78.7853,28.8971
+Uttar Pradesh,UP,Muzaffarnagar,9058,77.7289,29.4185
+Uttar Pradesh,UP,Pilibhit,9059,79.9968,28.5296
+Uttar Pradesh,UP,Pratapgarh,9060,81.8281,25.8688
+Uttar Pradesh,UP,Prayagraj,9061,81.9631,25.304
+Uttar Pradesh,UP,Rae Bareli,9062,81.1471,26.2256
+Uttar Pradesh,UP,Rampur,9063,79.1148,28.8194
+Uttar Pradesh,UP,Saharanpur,9064,77.5507,29.9531
+Uttar Pradesh,UP,Sambhal,9065,78.5538,28.4546
+Uttar Pradesh,UP,Sant Kabir Nagar,9066,83.0286,26.7836
+Uttar Pradesh,UP,Shahjahanpur,9067,79.8199,27.9486
+Uttar Pradesh,UP,Shamli,9068,77.284,29.4966
+Uttar Pradesh,UP,Shrawasti,9069,81.9052,27.7141
+Uttar Pradesh,UP,Siddharthnagar,9070,82.8684,27.2679
+Uttar Pradesh,UP,Sitapur,9071,80.8517,27.5158
+Uttar Pradesh,UP,Sonbhadra,9072,83.0513,24.4008
+Uttar Pradesh,UP,Sultanpur,9073,82.2243,26.2462
+Uttar Pradesh,UP,Unnao,9074,80.5701,26.6036
+Uttar Pradesh,UP,Varanasi,9075,82.9187,25.3934
+Uttarakhand,UK,Almora,5001,79.5031,29.6916
+Uttarakhand,UK,Bageshwar,5002,79.8623,29.9849
+Uttarakhand,UK,Chamoli,5003,79.5761,30.4943
+Uttarakhand,UK,Champawat,5004,80.0767,29.278
+Uttarakhand,UK,Dehradun,5005,77.9717,30.4606
+Uttarakhand,UK,Haridwar,5006,77.9938,29.8822
+Uttarakhand,UK,Nainital,5007,79.4668,29.3198
+Uttarakhand,UK,Pauri Garhwal,5008,78.7608,29.8833
+Uttarakhand,UK,Pithoragarh,5009,80.3494,30.1214
+Uttarakhand,UK,Rudraprayag,5010,79.0514,30.5086
+Uttarakhand,UK,Tehri Garhwal,5011,78.5366,30.4374
+Uttarakhand,UK,Udham Singh Nagar,5012,79.4778,29.0379
+Uttarakhand,UK,Uttarkashi,5013,78.6045,30.9728
+West Bengal,WB,Alipurduar,19001,89.4577,26.6299
+West Bengal,WB,Bankura,19002,87.135,23.1388
+West Bengal,WB,Birbhum,19003,87.6609,23.9601
+West Bengal,WB,Cooch Behar,19004,89.365,26.2934
+West Bengal,WB,Dakshin Dinajpur,19005,88.5695,25.3678
+West Bengal,WB,Darjeeling,19006,88.2624,26.844
+West Bengal,WB,Hooghly,19007,88.0708,22.8767
+West Bengal,WB,Howrah,19008,88.0688,22.5189
+West Bengal,WB,Jalpaiguri,19009,88.7638,26.6842
+West Bengal,WB,Jhargram,19010,86.9529,22.3573
+West Bengal,WB,Kalimpong,19011,88.6272,27.0309
+West Bengal,WB,Kolkata,19012,88.3464,22.5563
+West Bengal,WB,Malda,19013,88.084,25.1449
+West Bengal,WB,Murshidabad,19014,88.2256,24.1749
+West Bengal,WB,Nadia,19015,88.5137,23.4875
+West Bengal,WB,North 24 Parganas,19016,88.7319,22.7305
+West Bengal,WB,Paschim Bardhaman,19017,87.156,23.666
+West Bengal,WB,Paschim Medinipur,19018,87.4191,22.4402
+West Bengal,WB,Purba Bardhaman,19019,87.9503,23.356
+West Bengal,WB,Purba Medinipur,19020,87.7745,22.0302
+West Bengal,WB,Purulia,19021,86.4239,23.2798
+West Bengal,WB,South 24 Parganas,19022,88.5201,22.1776
+West Bengal,WB,Uttar Dinajpur,19023,88.1576,25.8917

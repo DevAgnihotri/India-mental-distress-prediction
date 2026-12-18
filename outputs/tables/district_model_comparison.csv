@@ -1,0 +1,4 @@
+Model,Predictors,R2,RMSE,MAE
+Combined,"depression, hardship",0.393702,1.333394,1.051668
+Depression only,depression,0.232882,1.499845,1.200044
+Hardship only,hardship,0.053420,1.666073,1.325820

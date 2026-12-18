@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Temp / build
+node_modules/
+*.log
+__pycache__/
+.ipynb_checkpoints/
+
+# Large generated file (regenerate with scripts/export_district_outputs.py)
+outputs/tables/district_predictions.csv

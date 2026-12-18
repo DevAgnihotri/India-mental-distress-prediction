@@ -1,0 +1,5 @@
+Model,Predictors,R2,RMSE,MAE
+Depression only,depression,0.497105,0.975135,0.768801
+Hardship only,hardship,0.047160,1.342258,1.048286
+Combined,"depression, hardship",0.687325,0.768905,0.596751
+Random forest (benchmark),"depression, hardship",0.410657,1.055626,0.885678
